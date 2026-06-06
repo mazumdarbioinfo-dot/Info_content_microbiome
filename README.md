@@ -301,12 +301,12 @@ IC keystone ranking (whole 12-species community, reaction projection):
 
 | rank | organism | ΔIC | rank | organism | ΔIC |
 |------|----------|----:|------|----------|----:|
-| 1 | *S. oralis* | +0.0204 | 7 | *T. forsythia* | −0.0007 |
-| 2 | *A. actinomycetemcomitans* | +0.0165 | 8 | *F. nucleatum* | −0.0006 |
-| 3 | *S. gordonii* | +0.0128 | 9 | *S. mutans* | −0.0005 |
-| 4 | *A. oris* | −0.0023 | 10 | *P. gingivalis* | −0.0003 |
-| 5 | *T. denticola* | −0.0014 | 11 | *P. intermedia* | −0.0003 |
-| 6 | *V. parvula* | −0.0010 | 12 | *S. sanguinis* | −0.0002 |
+| 1 | *S. oralis* | +0.0204 | 1 | *T. forsythia* | −0.0007 |
+| 2 | *A. actinomycetemcomitans* | +0.0165 | 2 | *F. nucleatum* | −0.0006 |
+| 3 | *S. gordonii* | +0.0128 | 3 | *S. mutans* | −0.0005 |
+| 4 | *A. oris* | −0.0023 | 4 | *P. gingivalis* | −0.0003 |
+| 5 | *T. denticola* | −0.0014 | 5 | *P. intermedia* | −0.0003 |
+| 6 | *V. parvula* | −0.0010 | 6 | *S. sanguinis* | −0.0002 |
 
 The metabolic-information keystones are the early-colonizer streptococci and
 *Aggregatibacter* — metabolically versatile foundational species whose distinctive
