@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Subgingival — Dental Biofilm Network Explorer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#06100e; --bg2:#0a1714; --panel:#0c1c18; --panel2:#102420;
+  --line:#1c322c; --line2:#27463d;
+  --ink:#dcefe8; --ink-dim:#7fa298; --ink-faint:#4f6f66;
+  --accent:#57e0bd; --accent-dim:#2c8a73;
+  --shared:#f4f9f6; --warn:#d1495b;
+  --shadow:0 18px 50px -20px rgba(0,0,0,.8);
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{
+  background:
+    radial-gradient(1200px 700px at 78% -8%, rgba(87,224,189,.10), transparent 60%),
+    radial-gradient(900px 600px at 8% 110%, rgba(209,73,91,.10), transparent 55%),
+    var(--bg);
+  color:var(--ink); font-family:"IBM Plex Mono",monospace; font-size:13px;
+  overflow:hidden;
+}
+body::before{ /* grain */
+  content:""; position:fixed; inset:0; pointer-events:none; opacity:.04; z-index:9;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.app{display:grid; grid-template-columns:360px 1fr; grid-template-rows:auto 1fr;
+  height:100vh; gap:0;}
+header{grid-column:1/-1; display:flex; align-items:flex-end; justify-content:space-between;
+  padding:18px 26px 14px; border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg, rgba(16,36,32,.6), transparent);}
+.brand{display:flex; flex-direction:column; gap:2px}
+.kicker{font-size:10.5px; letter-spacing:.32em; text-transform:uppercase; color:var(--accent-dim)}
+h1{font-family:"Fraunces",serif; font-weight:600; font-size:30px; line-height:1; margin:0;
+  letter-spacing:-.01em; color:var(--ink)}
+h1 em{font-style:italic; color:var(--accent)}
+.subtitle{font-size:11px; color:var(--ink-dim); margin-top:5px; max-width:520px; line-height:1.5}
+.ic-readout{text-align:right; display:flex; flex-direction:column; align-items:flex-end; gap:2px}
+.ic-label{font-size:10px; letter-spacing:.22em; text-transform:uppercase; color:var(--ink-faint)}
+.ic-value{font-family:"Fraunces",serif; font-size:46px; line-height:.95; font-weight:600;
+  color:var(--accent); font-variant-numeric:tabular-nums;
+  text-shadow:0 0 28px rgba(87,224,189,.35)}
+.ic-sub{font-size:10.5px; color:var(--ink-dim)}
+
+/* panels */
+aside{padding:16px 14px; overflow-y:auto; border-right:1px solid var(--line)}
+aside.right{border-right:none; border-left:1px solid var(--line); padding:20px 30px}
+.panel-title{font-size:10.5px; letter-spacing:.24em; text-transform:uppercase;
+  color:var(--ink-faint); margin:4px 4px 12px; display:flex; justify-content:space-between}
+.group-label{font-size:9.5px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--ink-faint); margin:14px 6px 7px; display:flex; align-items:center; gap:8px}
+.group-label::after{content:""; flex:1; height:1px; background:var(--line)}
+
+.chip{display:flex; align-items:center; gap:10px; padding:8px 10px; margin:5px 0;
+  border:1px solid var(--line); border-radius:9px; cursor:pointer; position:relative;
+  background:var(--panel); transition:.18s ease; user-select:none}
+.chip:hover{border-color:var(--line2); background:var(--panel2); transform:translateX(2px)}
+.chip .dot{width:11px; height:11px; border-radius:50%; flex:none; transition:.2s;
+  box-shadow:0 0 0 0 rgba(0,0,0,0)}
+.chip .meta{flex:1; min-width:0}
+.chip .nm{font-style:italic; font-family:"Fraunces",serif; font-size:14px; color:var(--ink);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.chip .role{font-size:9.5px; color:var(--ink-dim); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.chip .kos{font-size:10px; color:var(--ink-faint); font-variant-numeric:tabular-nums}
+.chip.on{background:var(--panel2)}
+.chip.on .dot{box-shadow:0 0 12px 1px currentColor}
+.chip.on .nm{color:#fff}
+.chip .check{position:absolute; right:9px; top:9px; width:5px; height:5px; border-radius:50%;
+  background:var(--ink-faint); transition:.2s}
+.chip.on .check{background:var(--accent); box-shadow:0 0 8px var(--accent)}
+
+.presets{display:flex; flex-wrap:wrap; gap:6px; margin:4px 4px 6px}
+.preset{font-size:10px; padding:6px 9px; border:1px solid var(--line2); border-radius:7px;
+  color:var(--ink-dim); cursor:pointer; background:transparent; transition:.15s;
+  font-family:inherit; letter-spacing:.02em}
+.preset:hover{color:var(--bg); background:var(--accent); border-color:var(--accent)}
+
+/* metrics */
+.analysis{max-width:880px; margin:0 auto}
+.stat-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:2px 0 20px}
+.stat{border:1px solid var(--line); border-radius:9px; padding:13px 14px; background:var(--panel)}
+.stat .v{font-family:"Fraunces",serif; font-size:27px; color:var(--ink); font-variant-numeric:tabular-nums; line-height:1}
+.stat .l{font-size:9.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint); margin-top:6px}
+
+.ks-row{display:grid; grid-template-columns:150px 1fr; align-items:center; gap:12px; margin:9px 0}
+.ks-name{font-family:"Fraunces",serif; font-style:italic; font-size:14px; text-align:right;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ks-bar-wrap{position:relative; height:24px; background:var(--panel); border-radius:6px; overflow:hidden;
+  border:1px solid var(--line)}
+.ks-bar{position:absolute; left:0; top:0; height:100%; border-radius:5px; transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.ks-val{position:absolute; right:8px; top:50%; transform:translateY(-50%); font-size:11px;
+  color:var(--ink); font-variant-numeric:tabular-nums; text-shadow:0 1px 2px #000}
+.ks-row.top .ks-name{color:var(--accent)}
+.crown{font-size:10px; color:var(--accent); letter-spacing:.1em}
+
+.note{margin:18px 0 2px; padding:14px 16px; border:1px dashed var(--line2); border-radius:9px;
+  font-size:11px; line-height:1.65; color:var(--ink-dim)}
+.note b{color:var(--accent); font-weight:500}
+.note .warn{color:var(--warn)}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-thumb{background:var(--line2); border-radius:4px}
+::-webkit-scrollbar-track{background:transparent}
+@keyframes fadein{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
+header,aside{animation:fadein .6s both}
+aside{animation-delay:.05s} aside.right{animation-delay:.14s}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="brand">
+      <div class="kicker">Information content & keystone explorer</div>
+      <h1>Sub<em>gingival</em></h1>
+      <div class="subtitle">A model dental-plaque consortium assembled from KEGG metabolic networks. Toggle species to grow the biofilm; the community information content and the keystone ranking recompute live.</div>
+    </div>
+    <div class="ic-readout">
+      <div class="ic-label">Community IC</div>
+      <div class="ic-value" id="icval">—</div>
+      <div class="ic-sub" id="icsub">add ≥1 species</div>
+    </div>
+  </header>
+
+  <aside class="left">
+    <div class="panel-title"><span>Consortium</span><span id="activecount">0 / 12</span></div>
+    <div class="presets" id="presets"></div>
+    <div id="palette"></div>
+  </aside>
+
+  <aside class="right">
+   <div class="analysis">
+    <div class="panel-title"><span>Live metrics</span></div>
+    <div class="stat-grid">
+      <div class="stat"><div class="v" id="s_kos">0</div><div class="l">KOs (total)</div></div>
+      <div class="stat"><div class="v" id="s_core">0</div><div class="l">in core network</div></div>
+      <div class="stat"><div class="v" id="s_edges">0</div><div class="l">reaction links</div></div>
+      <div class="stat"><div class="v" id="s_shared">0</div><div class="l">shared KOs</div></div>
+    </div>
+    <div class="panel-title"><span>Keystone ranking</span><span style="color:var(--ink-faint)">|ΔIC|</span></div>
+    <div id="keystones"></div>
+    <div class="note" id="note">
+      <b>Keystone</b> = leave-one-out change in information content when a species' unique
+      KOs are removed. It flags the species whose distinctive metabolism most shapes the
+      network — typically the early-colonizer streptococci, not <span class="warn">P. gingivalis</span>,
+      whose clinical "keystone" role is immunological rather than metabolic.
+      <div style="margin-top:9px;padding-top:9px;border-top:1px solid var(--line);color:var(--ink-faint);font-size:9.5px;line-height:1.6">
+        Model &amp; method after Mazumdar, Amar &amp; Segrè (2013),
+        <span style="font-style:italic">Metabolic Proximity in the Order of Colonization of a Microbial Community</span>,
+        PLOS ONE 8(10):e77617 ·
+        <a href="https://doi.org/10.1371/journal.pone.0077617" target="_blank" rel="noopener" style="color:var(--accent-dim)">doi:10.1371/journal.pone.0077617</a>
+      </div>
+    </div>
+   </div>
+  </aside>
+</div>
+
+<script>
+const DATA = __DATA__;
+</script>
+<script src="app.js"></script>
+</body>
+</html>

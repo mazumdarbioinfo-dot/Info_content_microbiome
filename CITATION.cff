@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: >-
+  This software builds on the concepts in Mazumdar, Amar & Segrè (2013). If you
+  use it, please cite that paper (see preferred-citation below).
+title: "info_net: Network information content for KEGG organism communities"
+abstract: >-
+  Tools to compute the information content (normalized eigenvector-centrality
+  entropy) of KEGG organism metabolic networks, screen organism pairs for
+  metabolic synergy, and rank keystone organisms and pathways within a microbial
+  community. Includes a dental-biofilm case study and an interactive network
+  explorer. Builds on the metabolic-distance, added-information, and metabolic
+  synergy framework of Mazumdar, Amar & Segrè (2013).
+type: software
+authors:
+  - name: "info_net contributors"
+keywords:
+  - microbiome
+  - metabolic networks
+  - KEGG
+  - information content
+  - keystone species
+  - biofilm
+  - synbiotic
+license: MIT
+preferred-citation:
+  type: article
+  title: "Metabolic Proximity in the Order of Colonization of a Microbial Community"
+  authors:
+    - family-names: Mazumdar
+      given-names: Varun
+    - family-names: Amar
+      given-names: Salomon
+    - family-names: Segrè
+      given-names: Daniel
+  journal: "PLOS ONE"
+  volume: 8
+  issue: 10
+  start: "e77617"
+  year: 2013
+  doi: "10.1371/journal.pone.0077617"
+  url: "https://doi.org/10.1371/journal.pone.0077617"
+  publisher:
+    name: "Public Library of Science"

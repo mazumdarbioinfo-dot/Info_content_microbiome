@@ -1,0 +1,14 @@
+{
+ "sgo":{"name":"S. gordonii","role":"Early colonizer","color":"#36c9a8"},
+ "ssa":{"name":"S. sanguinis","role":"Early colonizer","color":"#3fb6d3"},
+ "sor":{"name":"S. oralis","role":"Early colonizer","color":"#5ad6c0"},
+ "aos":{"name":"A. oris","role":"Early colonizer","color":"#7bd389"},
+ "smu":{"name":"S. mutans","role":"Acidogenic / caries","color":"#f2c14e"},
+ "vpr":{"name":"V. parvula","role":"Bridging (lactate)","color":"#f0a35e"},
+ "fnu":{"name":"F. nucleatum","role":"Bridge / orange","color":"#ef8354"},
+ "pit":{"name":"P. intermedia","role":"Orange complex","color":"#e85d75"},
+ "aat":{"name":"A. actinomycetemc.","role":"Aggressive perio.","color":"#c05299"},
+ "pgi":{"name":"P. gingivalis","role":"Red complex (keystone path.)","color":"#d1495b"},
+ "tfo":{"name":"T. forsythia","role":"Red complex","color":"#b33951"},
+ "tde":{"name":"T. denticola","role":"Red complex","color":"#8c2f39"}
+}

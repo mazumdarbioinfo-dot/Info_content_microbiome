@@ -1,0 +1,217 @@
+pathway,name,organism,n_kos,n_unique_kos,delta,abs_delta
+00230,Purine metabolism,sgo,33,0,0.0,0.0
+00230,Purine metabolism,ssa,33,0,0.0,0.0
+00230,Purine metabolism,smu,32,0,0.0,0.0
+00230,Purine metabolism,sor,34,1,0.02057033714566614,0.02057033714566614
+00230,Purine metabolism,aos,40,7,-7.661120126023491e-05,7.661120126023491e-05
+00230,Purine metabolism,vpr,37,1,-1.093134946972274e-05,1.093134946972274e-05
+00230,Purine metabolism,fnu,29,0,0.0,0.0
+00230,Purine metabolism,aat,36,9,0.021365642050979128,0.021365642050979128
+00230,Purine metabolism,pit,29,1,-1.0931349469112117e-05,1.0931349469112117e-05
+00230,Purine metabolism,pgi,29,0,0.0,0.0
+00230,Purine metabolism,tfo,27,0,0.0,0.0
+00230,Purine metabolism,tde,25,0,0.0,0.0
+00240,Pyrimidine metabolism,sgo,27,1,0.012994800023844177,0.012994800023844177
+00240,Pyrimidine metabolism,ssa,27,0,0.0,0.0
+00240,Pyrimidine metabolism,smu,27,0,0.0,0.0
+00240,Pyrimidine metabolism,sor,29,1,0.02057033714566614,0.02057033714566614
+00240,Pyrimidine metabolism,aos,23,2,-2.1867062928504488e-05,2.1867062928504488e-05
+00240,Pyrimidine metabolism,vpr,29,1,-1.093134946972274e-05,1.093134946972274e-05
+00240,Pyrimidine metabolism,fnu,21,0,0.0,0.0
+00240,Pyrimidine metabolism,aat,27,1,0.012994800023845454,0.012994800023845454
+00240,Pyrimidine metabolism,pit,27,1,-1.0931349469112117e-05,1.0931349469112117e-05
+00240,Pyrimidine metabolism,pgi,26,0,0.0,0.0
+00240,Pyrimidine metabolism,tfo,26,0,0.0,0.0
+00240,Pyrimidine metabolism,tde,23,2,-2.1867062930835957e-05,2.1867062930835957e-05
+00760,Nicotinate and nicotinamide metabolism,sgo,8,0,0.0,0.0
+00760,Nicotinate and nicotinamide metabolism,ssa,8,0,0.0,0.0
+00760,Nicotinate and nicotinamide metabolism,smu,8,0,0.0,0.0
+00760,Nicotinate and nicotinamide metabolism,sor,8,1,0.02057033714566614,0.02057033714566614
+00760,Nicotinate and nicotinamide metabolism,aos,11,0,0.0,0.0
+00760,Nicotinate and nicotinamide metabolism,vpr,7,0,0.0,0.0
+00760,Nicotinate and nicotinamide metabolism,fnu,9,0,0.0,0.0
+00760,Nicotinate and nicotinamide metabolism,aat,10,2,-2.1867062928226932e-05,2.1867062928226932e-05
+00760,Nicotinate and nicotinamide metabolism,pit,13,0,0.0,0.0
+00760,Nicotinate and nicotinamide metabolism,pgi,13,0,0.0,0.0
+00760,Nicotinate and nicotinamide metabolism,tfo,11,0,0.0,0.0
+00760,Nicotinate and nicotinamide metabolism,tde,8,0,0.0,0.0
+02010,ABC transporters,sgo,70,0,0.0,0.0
+02010,ABC transporters,ssa,89,1,-1.093134946927865e-05,1.093134946927865e-05
+02010,ABC transporters,smu,90,1,-1.093134946972274e-05,1.093134946972274e-05
+02010,ABC transporters,sor,80,0,0.0,0.0
+02010,ABC transporters,aos,74,21,-0.000230479017193308,0.000230479017193308
+02010,ABC transporters,vpr,48,1,-1.0931349469112117e-05,1.0931349469112117e-05
+02010,ABC transporters,fnu,52,0,0.0,0.0
+02010,ABC transporters,aat,96,38,-0.00041848618253259584,0.00041848618253259584
+02010,ABC transporters,pit,13,0,0.0,0.0
+02010,ABC transporters,pgi,16,0,0.0,0.0
+02010,ABC transporters,tfo,16,0,0.0,0.0
+02010,ABC transporters,tde,64,9,-9.853951584276599e-05,9.853951584276599e-05
+02020,Two-component system,sgo,39,1,-1.0931349469056606e-05,1.0931349469056606e-05
+02020,Two-component system,ssa,37,1,-1.0931349469500695e-05,1.0931349469500695e-05
+02020,Two-component system,smu,47,7,-7.661120126040144e-05,7.661120126040144e-05
+02020,Two-component system,sor,37,2,-2.1867062929725734e-05,2.1867062929725734e-05
+02020,Two-component system,aos,36,10,-0.00010951025574046369,0.00010951025574046369
+02020,Two-component system,vpr,25,5,-5.4700418998077094e-05,5.4700418998077094e-05
+02020,Two-component system,fnu,25,6,-6.565362018567944e-05,6.565362018567944e-05
+02020,Two-component system,aat,48,20,-0.00021945978118881326,0.00021945978118881326
+02020,Two-component system,pit,14,0,0.0,0.0
+02020,Two-component system,pgi,16,1,-1.0931349469001095e-05,1.0931349469001095e-05
+02020,Two-component system,tfo,23,6,-6.565362018512433e-05,6.565362018512433e-05
+02020,Two-component system,tde,29,12,-0.00013146491674476124,0.00013146491674476124
+02024,Quorum sensing,sgo,34,0,0.0,0.0
+02024,Quorum sensing,ssa,35,0,0.0,0.0
+02024,Quorum sensing,smu,43,9,-9.853951584187781e-05,9.853951584187781e-05
+02024,Quorum sensing,sor,31,1,-1.0931349469611717e-05,1.0931349469611717e-05
+02024,Quorum sensing,aos,27,0,0.0,0.0
+02024,Quorum sensing,vpr,26,0,0.0,0.0
+02024,Quorum sensing,fnu,20,0,0.0,0.0
+02024,Quorum sensing,aat,36,17,-0.00018642860938328232,0.00018642860938328232
+02024,Quorum sensing,pit,15,2,-2.1867062929337155e-05,2.1867062929337155e-05
+02024,Quorum sensing,pgi,12,1,-1.093134946972274e-05,1.093134946972274e-05
+02024,Quorum sensing,tfo,14,1,-1.093134946972274e-05,1.093134946972274e-05
+02024,Quorum sensing,tde,27,0,0.0,0.0
+00620,Pyruvate metabolism,sgo,24,0,0.0,0.0
+00620,Pyruvate metabolism,ssa,24,0,0.0,0.0
+00620,Pyruvate metabolism,smu,24,0,0.0,0.0
+00620,Pyruvate metabolism,sor,22,0,0.0,0.0
+00620,Pyruvate metabolism,aos,20,3,-3.280714355136105e-05,3.280714355136105e-05
+00620,Pyruvate metabolism,vpr,26,6,-6.565362018390308e-05,6.565362018390308e-05
+00620,Pyruvate metabolism,fnu,20,2,-2.18670629300588e-05,2.18670629300588e-05
+00620,Pyruvate metabolism,aat,31,5,-5.4700418997244427e-05,5.4700418997244427e-05
+00620,Pyruvate metabolism,pit,17,0,0.0,0.0
+00620,Pyruvate metabolism,pgi,16,0,0.0,0.0
+00620,Pyruvate metabolism,tfo,18,0,0.0,0.0
+00620,Pyruvate metabolism,tde,19,0,0.0,0.0
+03010,Ribosome,sgo,56,0,0.0,0.0
+03010,Ribosome,ssa,55,0,0.0,0.0
+03010,Ribosome,smu,56,0,0.0,0.0
+03010,Ribosome,sor,56,0,0.0,0.0
+03010,Ribosome,aos,56,0,0.0,0.0
+03010,Ribosome,vpr,57,1,-1.0931349470499896e-05,1.0931349470499896e-05
+03010,Ribosome,fnu,53,0,0.0,0.0
+03010,Ribosome,aat,56,0,0.0,0.0
+03010,Ribosome,pit,54,0,0.0,0.0
+03010,Ribosome,pgi,57,0,0.0,0.0
+03010,Ribosome,tfo,57,0,0.0,0.0
+03010,Ribosome,tde,56,0,0.0,0.0
+00970,Aminoacyl-tRNA biosynthesis,sgo,45,0,0.0,0.0
+00970,Aminoacyl-tRNA biosynthesis,ssa,45,0,0.0,0.0
+00970,Aminoacyl-tRNA biosynthesis,smu,45,0,0.0,0.0
+00970,Aminoacyl-tRNA biosynthesis,sor,45,0,0.0,0.0
+00970,Aminoacyl-tRNA biosynthesis,aos,43,0,0.0,0.0
+00970,Aminoacyl-tRNA biosynthesis,vpr,46,0,0.0,0.0
+00970,Aminoacyl-tRNA biosynthesis,fnu,46,1,-1.0931349468334961e-05,1.0931349468334961e-05
+00970,Aminoacyl-tRNA biosynthesis,aat,44,0,0.0,0.0
+00970,Aminoacyl-tRNA biosynthesis,pit,42,0,0.0,0.0
+00970,Aminoacyl-tRNA biosynthesis,pgi,42,0,0.0,0.0
+00970,Aminoacyl-tRNA biosynthesis,tfo,42,0,0.0,0.0
+00970,Aminoacyl-tRNA biosynthesis,tde,46,2,-2.186706292811591e-05,2.186706292811591e-05
+00010,Glycolysis / Gluconeogenesis,sgo,23,0,0.0,0.0
+00010,Glycolysis / Gluconeogenesis,ssa,23,0,0.0,0.0
+00010,Glycolysis / Gluconeogenesis,smu,21,0,0.0,0.0
+00010,Glycolysis / Gluconeogenesis,sor,20,0,0.0,0.0
+00010,Glycolysis / Gluconeogenesis,aos,24,2,-2.1867062929170622e-05,2.1867062929170622e-05
+00010,Glycolysis / Gluconeogenesis,vpr,18,1,-1.0931349469944784e-05,1.0931349469944784e-05
+00010,Glycolysis / Gluconeogenesis,fnu,20,0,0.0,0.0
+00010,Glycolysis / Gluconeogenesis,aat,21,2,-2.186706293011431e-05,2.186706293011431e-05
+00010,Glycolysis / Gluconeogenesis,pit,19,0,0.0,0.0
+00010,Glycolysis / Gluconeogenesis,pgi,18,0,0.0,0.0
+00010,Glycolysis / Gluconeogenesis,tfo,24,2,-2.1867062930336356e-05,2.1867062930336356e-05
+00010,Glycolysis / Gluconeogenesis,tde,19,1,-1.0931349467446783e-05,1.0931349467446783e-05
+00190,Oxidative phosphorylation,sgo,18,0,0.0,0.0
+00190,Oxidative phosphorylation,ssa,18,0,0.0,0.0
+00190,Oxidative phosphorylation,smu,9,0,0.0,0.0
+00190,Oxidative phosphorylation,sor,9,0,0.0,0.0
+00190,Oxidative phosphorylation,aos,31,6,-6.565362018534637e-05,6.565362018534637e-05
+00190,Oxidative phosphorylation,vpr,15,0,0.0,0.0
+00190,Oxidative phosphorylation,fnu,18,0,0.0,0.0
+00190,Oxidative phosphorylation,aat,16,4,-4.375159451447397e-05,4.375159451447397e-05
+00190,Oxidative phosphorylation,pit,21,1,-1.093134946922314e-05,1.093134946922314e-05
+00190,Oxidative phosphorylation,pgi,12,0,0.0,0.0
+00190,Oxidative phosphorylation,tfo,21,0,0.0,0.0
+00190,Oxidative phosphorylation,tde,6,0,0.0,0.0
+00520,Amino sugar and nucleotide sugar metabolism,sgo,25,0,0.0,0.0
+00520,Amino sugar and nucleotide sugar metabolism,ssa,27,0,0.0,0.0
+00520,Amino sugar and nucleotide sugar metabolism,smu,23,0,0.0,0.0
+00520,Amino sugar and nucleotide sugar metabolism,sor,25,0,0.0,0.0
+00520,Amino sugar and nucleotide sugar metabolism,aos,29,1,-1.0931349469833762e-05,1.0931349469833762e-05
+00520,Amino sugar and nucleotide sugar metabolism,vpr,14,1,-1.0931349469500695e-05,1.0931349469500695e-05
+00520,Amino sugar and nucleotide sugar metabolism,fnu,18,0,0.0,0.0
+00520,Amino sugar and nucleotide sugar metabolism,aat,29,4,-4.3751594513863346e-05,4.3751594513863346e-05
+00520,Amino sugar and nucleotide sugar metabolism,pit,16,1,-1.093134946927865e-05,1.093134946927865e-05
+00520,Amino sugar and nucleotide sugar metabolism,pgi,16,0,0.0,0.0
+00520,Amino sugar and nucleotide sugar metabolism,tfo,20,3,-3.280714355463621e-05,3.280714355463621e-05
+00520,Amino sugar and nucleotide sugar metabolism,tde,11,1,-1.0931349467446783e-05,1.0931349467446783e-05
+00720,Other carbon fixation pathways,sgo,14,0,0.0,0.0
+00720,Other carbon fixation pathways,ssa,14,0,0.0,0.0
+00720,Other carbon fixation pathways,smu,11,0,0.0,0.0
+00720,Other carbon fixation pathways,sor,11,0,0.0,0.0
+00720,Other carbon fixation pathways,aos,15,0,0.0,0.0
+00720,Other carbon fixation pathways,vpr,22,5,-5.470041899841016e-05,5.470041899841016e-05
+00720,Other carbon fixation pathways,fnu,10,0,0.0,0.0
+00720,Other carbon fixation pathways,aat,18,5,-5.470041899752198e-05,5.470041899752198e-05
+00720,Other carbon fixation pathways,pit,18,0,0.0,0.0
+00720,Other carbon fixation pathways,pgi,20,0,0.0,0.0
+00720,Other carbon fixation pathways,tfo,21,0,0.0,0.0
+00720,Other carbon fixation pathways,tde,14,0,0.0,0.0
+00500,Starch and sucrose metabolism,sgo,24,0,0.0,0.0
+00500,Starch and sucrose metabolism,ssa,25,0,0.0,0.0
+00500,Starch and sucrose metabolism,smu,26,1,-1.0931349469833762e-05,1.0931349469833762e-05
+00500,Starch and sucrose metabolism,sor,20,0,0.0,0.0
+00500,Starch and sucrose metabolism,aos,27,7,-7.661120126012388e-05,7.661120126012388e-05
+00500,Starch and sucrose metabolism,vpr,3,0,0.0,0.0
+00500,Starch and sucrose metabolism,fnu,11,0,0.0,0.0
+00500,Starch and sucrose metabolism,aat,11,1,-1.093134946927865e-05,1.093134946927865e-05
+00500,Starch and sucrose metabolism,pit,11,0,0.0,0.0
+00500,Starch and sucrose metabolism,pgi,8,0,0.0,0.0
+00500,Starch and sucrose metabolism,tfo,12,1,-1.0931349469334162e-05,1.0931349469334162e-05
+00500,Starch and sucrose metabolism,tde,10,2,-2.1867062915403856e-05,2.1867062915403856e-05
+00270,Cysteine and methionine metabolism,sgo,20,0,0.0,0.0
+00270,Cysteine and methionine metabolism,ssa,24,0,0.0,0.0
+00270,Cysteine and methionine metabolism,smu,22,1,-1.0931349467946383e-05,1.0931349467946383e-05
+00270,Cysteine and methionine metabolism,sor,20,0,0.0,0.0
+00270,Cysteine and methionine metabolism,aos,26,0,0.0,0.0
+00270,Cysteine and methionine metabolism,vpr,29,4,-4.3751594517249526e-05,4.3751594517249526e-05
+00270,Cysteine and methionine metabolism,fnu,14,0,0.0,0.0
+00270,Cysteine and methionine metabolism,aat,21,1,-1.0931349464726736e-05,1.0931349464726736e-05
+00270,Cysteine and methionine metabolism,pit,13,0,0.0,0.0
+00270,Cysteine and methionine metabolism,pgi,13,0,0.0,0.0
+00270,Cysteine and methionine metabolism,tfo,20,0,0.0,0.0
+00270,Cysteine and methionine metabolism,tde,8,0,0.0,0.0
+00860,Porphyrin metabolism,sgo,1,0,0.0,0.0
+00860,Porphyrin metabolism,ssa,27,0,0.0,0.0
+00860,Porphyrin metabolism,smu,1,0,0.0,0.0
+00860,Porphyrin metabolism,sor,2,0,0.0,0.0
+00860,Porphyrin metabolism,aos,11,1,-1.0931349467391271e-05,1.0931349467391271e-05
+00860,Porphyrin metabolism,vpr,35,1,-1.0931349469334162e-05,1.0931349469334162e-05
+00860,Porphyrin metabolism,fnu,28,1,-1.0931349468001894e-05,1.0931349468001894e-05
+00860,Porphyrin metabolism,aat,11,2,-2.1867062927727332e-05,2.1867062927727332e-05
+00860,Porphyrin metabolism,pit,4,0,0.0,0.0
+00860,Porphyrin metabolism,pgi,17,0,0.0,0.0
+00860,Porphyrin metabolism,tfo,16,0,0.0,0.0
+00860,Porphyrin metabolism,tde,23,0,0.0,0.0
+00650,Butanoate metabolism,sgo,8,0,0.0,0.0
+00650,Butanoate metabolism,ssa,8,0,0.0,0.0
+00650,Butanoate metabolism,smu,10,0,0.0,0.0
+00650,Butanoate metabolism,sor,7,0,0.0,0.0
+00650,Butanoate metabolism,aos,8,1,-1.093134946927865e-05,1.093134946927865e-05
+00650,Butanoate metabolism,vpr,13,1,-1.0931349469001095e-05,1.0931349469001095e-05
+00650,Butanoate metabolism,fnu,17,4,-4.3751594514751524e-05,4.3751594514751524e-05
+00650,Butanoate metabolism,aat,11,4,-4.375159451447397e-05,4.375159451447397e-05
+00650,Butanoate metabolism,pit,8,1,-1.0931349469611717e-05,1.0931349469611717e-05
+00650,Butanoate metabolism,pgi,17,0,0.0,0.0
+00650,Butanoate metabolism,tfo,13,0,0.0,0.0
+00650,Butanoate metabolism,tde,3,2,-2.1867062915958968e-05,2.1867062915958968e-05
+00051,Fructose and mannose metabolism,sgo,13,0,0.0,0.0
+00051,Fructose and mannose metabolism,ssa,13,0,0.0,0.0
+00051,Fructose and mannose metabolism,smu,19,6,-6.56536201849578e-05,6.56536201849578e-05
+00051,Fructose and mannose metabolism,sor,11,0,0.0,0.0
+00051,Fructose and mannose metabolism,aos,22,2,-2.1867062929226133e-05,2.1867062929226133e-05
+00051,Fructose and mannose metabolism,vpr,7,0,0.0,0.0
+00051,Fructose and mannose metabolism,fnu,9,0,0.0,0.0
+00051,Fructose and mannose metabolism,aat,15,1,-1.0931349470999496e-05,1.0931349470999496e-05
+00051,Fructose and mannose metabolism,pit,12,0,0.0,0.0
+00051,Fructose and mannose metabolism,pgi,10,0,0.0,0.0
+00051,Fructose and mannose metabolism,tfo,17,2,-2.1867062928837555e-05,2.1867062928837555e-05
+00051,Fructose and mannose metabolism,tde,7,2,-2.1867062927505287e-05,2.1867062927505287e-05
